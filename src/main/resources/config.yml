@@ -1,0 +1,8 @@
+messages:
+  prefix: "&6[SuperLodestone]&r "
+
+# Maximum number of lodestones a player can bind to
+max-binds: 8
+
+# Default access mode for new Super Lodestones (public/private)
+default-access-mode: "private"
